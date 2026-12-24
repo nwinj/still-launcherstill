@@ -1,6 +1,0 @@
-<resources>
-    <string name="battery_level">%1$d%%</string>
-    <string name="app_count">%1$d / %2$d</string>
-    <string name="video_service_name">Still • Short videos</string>
-    <string name="video_service_description">During timed and untimed sessions, Still checks the apps you choose and presses Back on recognized short-video screens. Untimed blocking stops when you end the session or turn blocking off. Screen data stays on your phone and is never saved. You can disable this service in Android Accessibility at any time.</string>
-</resources>
